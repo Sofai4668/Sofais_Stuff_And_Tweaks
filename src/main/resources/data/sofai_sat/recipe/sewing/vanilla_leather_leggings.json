@@ -1,0 +1,15 @@
+{
+  "type": "sofai_sat:sewing",
+  "ingredient": "minecraft:leather_leggings",
+  "components": {
+    "minecraft:item_model": "minecraft:leather_leggings",
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "minecraft:leather"
+    },
+    "minecraft:item_name": {
+      "translate": "item.minecraft.leather_leggings"
+    },
+    "!minecraft:lore": {}
+  }
+}

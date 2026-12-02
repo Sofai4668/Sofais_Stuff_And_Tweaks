@@ -1,0 +1,22 @@
+{
+  "type": "sofai_sat:sewing",
+  "ingredient": "minecraft:chainmail_helmet",
+  "components": {
+    "minecraft:item_model": "sofai_sat:armor_kris_scarf",
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "sofai_sat:kris_iron_slim",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_sat.name.kris_cape"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_sat.lore.kris_cape",
+        "color": "light_purple",
+        "italic": false
+      }
+    ]
+  }
+}

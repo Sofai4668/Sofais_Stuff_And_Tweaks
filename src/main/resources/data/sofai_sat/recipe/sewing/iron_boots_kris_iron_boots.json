@@ -1,0 +1,22 @@
+{
+  "type": "sofai_sat:sewing",
+  "ingredient": "minecraft:iron_boots",
+  "components": {
+    "minecraft:item_model": "sofai_sat:armor_kris_iron_boots",
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "sofai_sat:kris_iron_slim",
+      "equip_sound": "minecraft:item.armor.equip_iron"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_sat.name.kris_boots"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_sat.lore.kris_boots",
+        "color": "yellow",
+        "italic": false
+      }
+    ]
+  }
+}

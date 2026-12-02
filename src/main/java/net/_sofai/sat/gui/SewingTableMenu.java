@@ -163,7 +163,7 @@ public class SewingTableMenu extends AbstractContainerMenu {
     public ItemStack quickMoveStack(Player player, int slotIndex) {
         ItemStack clicked = ItemStack.EMPTY;
         Slot slot = this.slots.get(slotIndex);
-        if (slot != null && slot.hasItem()) {
+        if (slot.hasItem()) {
             ItemStack stack = slot.getItem();
             clicked = stack.copy();
             if (slotIndex == RESULT_SLOT) {
@@ -193,6 +193,6 @@ public class SewingTableMenu extends AbstractContainerMenu {
     public void removed(Player player) {
         super.removed(player);
         this.resultContainer.removeItemNoUpdate(1);
-        this.access.execute((lvl, pos) -> this.clearContainer(player, this.container));
+        this.access.execute((_, _) -> this.clearContainer(player, this.container));
     }
 }

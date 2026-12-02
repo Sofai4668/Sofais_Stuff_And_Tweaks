@@ -1,0 +1,22 @@
+{
+  "type": "sofai_sat:sewing",
+  "ingredient": "minecraft:bundle",
+  "components": {
+    "minecraft:item_model": "sofai_sat:armor_belt",
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "sofai_sat:bundle",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_sat.name.belt"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_sat.lore.belt",
+        "color": "yellow",
+        "italic": false
+      }
+    ]
+  }
+}

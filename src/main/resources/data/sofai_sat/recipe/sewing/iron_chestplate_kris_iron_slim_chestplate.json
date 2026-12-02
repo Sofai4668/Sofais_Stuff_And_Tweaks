@@ -1,0 +1,22 @@
+{
+  "type": "sofai_sat:sewing",
+  "ingredient": "minecraft:iron_chestplate",
+  "components": {
+    "minecraft:item_model": "sofai_sat:armor_kris_iron_slim_chestplate",
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "sofai_sat:kris_iron_slim",
+      "equip_sound": "minecraft:item.armor.equip_iron"
+    },
+    "minecraft:item_name": {
+      "translate": "armor.sofai_sat.name.kris_slim_chesptlate"
+    },
+    "minecraft:lore": [
+      {
+        "translate": "armor.sofai_sat.lore.kris_slim_chesptlate",
+        "color": "yellow",
+        "italic": false
+      }
+    ]
+  }
+}

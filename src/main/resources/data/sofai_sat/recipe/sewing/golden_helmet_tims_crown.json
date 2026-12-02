@@ -5,7 +5,8 @@
     "minecraft:item_model": "sofai_sat:golden_crown",
     "minecraft:equippable": {
       "slot": "head",
-      "asset_id": "sofai_sat:tim"
+      "asset_id": "sofai_sat:tim",
+      "equip_sound": "minecraft:item.armor.equip_gold"
     },
     "minecraft:item_name": {
       "text": "Golden Crown"

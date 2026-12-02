@@ -5,7 +5,8 @@
     "minecraft:item_model": "sofai_sat:armor_devil_horns",
     "minecraft:equippable": {
       "slot": "head",
-      "asset_id": "sofai_sat:devil_horns"
+      "asset_id": "sofai_sat:devil_horns",
+      "equip_sound": "minecraft:item.armor.equip_leather"
     },
     "minecraft:item_name": {
       "text": "Devil horns"

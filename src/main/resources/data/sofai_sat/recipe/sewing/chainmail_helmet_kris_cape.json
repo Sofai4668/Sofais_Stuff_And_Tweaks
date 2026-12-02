@@ -2,7 +2,7 @@
   "type": "sofai_sat:sewing",
   "ingredient": "minecraft:chainmail_helmet",
   "components": {
-    "minecraft:item_model": "sofai_sat:armor_kris_scarf",
+    "minecraft:item_model": "sofai_sat:armor_kris_cape",
     "minecraft:equippable": {
       "slot": "head",
       "asset_id": "sofai_sat:kris_iron_slim",

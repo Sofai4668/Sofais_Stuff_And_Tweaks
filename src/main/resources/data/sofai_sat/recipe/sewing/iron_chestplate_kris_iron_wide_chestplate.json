@@ -2,7 +2,7 @@
   "type": "sofai_sat:sewing",
   "ingredient": "minecraft:iron_chestplate",
   "components": {
-    "minecraft:item_model": "sofai_sat:armor_kris_iron_wide_chestplate",
+    "minecraft:item_model": "sofai_sat:armor_kris_iron_chestplate",
     "minecraft:equippable": {
       "slot": "chest",
       "asset_id": "sofai_sat:kris_iron_wide",
